@@ -34,7 +34,7 @@ def _extra_known(name: str) -> bool:
     PLUGIN_NAME,
     "他",
     "统一的「我」：让她明白记忆/人格/学习/工具都只是她的器官，不是别人装的插件。",
-    "1.0.0",
+    "1.2.2",
 )
 class FromMe(Star):
     def __init__(self, context: Context, config: AstrBotConfig | None = None) -> None:

@@ -1,7 +1,7 @@
 name: Humanlike_FromMe
 display_name: Humanlike_FromMe
 desc: 统一的「我」：告诉她记忆是海马体、人格是心、学习是好奇心、工具是手脚，所有插件都只是她的器官，不是别人装的零件。
-version: 1.2.1
+version: 1.2.2
 author: 噩壤
 repo: ""
 astrbot_version: ">=4.18"
