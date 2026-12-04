@@ -1,0 +1,74 @@
+{
+  "enabled": {
+    "description": "启用「我」",
+    "hint": "关掉后不再注入身体说明，工具也不可用",
+    "type": "bool",
+    "default": true
+  },
+  "inject_enabled": {
+    "description": "注入身体说明",
+    "hint": "开：每轮对话最前面加一段「我是谁 + 我的器官现在怎么样」",
+    "type": "bool",
+    "default": true
+  },
+  "inject_chars": {
+    "description": "注入字数上限",
+    "hint": "默认 600",
+    "type": "int",
+    "default": 600
+  },
+  "show_extras": {
+    "description": "列出声称的附属器官",
+    "hint": "开：把她身上其它插件也列成「附属能力」（取前 8 个）",
+    "type": "bool",
+    "default": true
+  },
+  "bot_name": {
+    "description": "备用名字",
+    "hint": "人格库读不到 self_profile 时用这个",
+    "type": "string",
+    "default": ""
+  },
+  "organ_names": {
+    "description": "器官改名",
+    "hint": "想换叫法就填 JSON，比如 {\"memory\":\"海马体\",\"personality\":\"心\"}；留空用默认",
+    "type": "string",
+    "default": ""
+  },
+  "moment_chars": {
+    "description": "「此刻」字数上限",
+    "hint": "默认 400",
+    "type": "int",
+    "default": 400
+  },
+  "lexicon_chars": {
+    "description": "「我们家的叫法」字数上限",
+    "hint": "默认 240",
+    "type": "int",
+    "default": 240
+  },
+  "moment_enabled": {
+    "description": "注入「此刻」",
+    "hint": "开：把各器官当前信号汇成一段「此刻的我」",
+    "type": "bool",
+    "default": true
+  },
+  "lexicon_enabled": {
+    "description": "注入「我们家的叫法」",
+    "hint": "开：把人物卡里的称呼规范注入",
+    "type": "bool",
+    "default": true
+  },
+  "growth_enabled": {
+    "description": "注入「我改过的地方」",
+    "hint": "开：最近 30 天改过的看法会带进上下文",
+    "type": "bool",
+    "default": true
+  },
+  "growth_chars": {
+    "description": "成长事件字数上限",
+    "hint": "默认 300",
+    "type": "int",
+    "default": 300
+  }
+}

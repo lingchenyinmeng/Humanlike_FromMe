@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Humanlike_FromMe</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script>
+    (function () {
+      var m = (location.pathname || "").match(/\/_t\/([^\/]+)/);
+      var token = m ? m[1] : "";
+      var s = document.createElement("script");
+      s.src = "/api/v1/plugins/page-bridge-sdk.js?asset_token=" + encodeURIComponent(token);
+      s.async = false;
+      document.head.appendChild(s);
+    })();
+  </script>
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <div class="title">
+        <h1>我</h1>
+        <span class="sub" id="hint">加载中…</span>
+      </div>
+      <button class="ghost" id="refreshBtn">重新摸一遍</button>
+    </header>
+
+    <section class="card-block">
+      <h2>我是谁</h2>
+      <div id="meBox" class="persona"></div>
+    </section>
+
+    <section class="card-block">
+      <h2>此刻</h2>
+      <pre id="momentBox" class="body-text">加载中…</pre>
+    </section>
+
+    <section class="card-block">
+      <h2>我的器官</h2>
+      <div id="organBox" class="organ-list"></div>
+    </section>
+
+    <section class="card-block">
+      <h2>我改过的地方</h2>
+      <pre id="growthBox" class="body-text">加载中…</pre>
+    </section>
+
+    <section class="card-block">
+      <h2>我们家的叫法</h2>
+      <pre id="lexiconBox" class="body-text">加载中…</pre>
+      <div id="alignBox" class="muted small"></div>
+    </section>
+
+    <section class="card-block">
+      <h2>附属能力</h2>
+      <div id="extraBox" class="muted small"></div>
+    </section>
+
+    <section class="card-block">
+      <h2>她怎么理解自己</h2>
+      <pre id="textBox" class="body-text"></pre>
+    </section>
+
+    <footer class="foot"><span id="footHint">加载中…</span></footer>
+  </div>
+  <script src="./app.js"></script>
+</body>
+</html>
