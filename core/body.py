@@ -33,8 +33,8 @@ CORE_ORGANS: list[dict] = [
     {
         "key": "learning",
         "name": "好奇心",
-        "role": "学习",
-        "plugin": "Humanlike_Learning",
+        "role": "学习（独处时学点东西）",
+        "plugin": "Humanlike_AloneTime",
         "db": "learning.db",
     },
 ]

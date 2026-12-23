@@ -34,7 +34,7 @@ def _extra_known(name: str) -> bool:
     PLUGIN_NAME,
     "他",
     "统一的「我」：让她明白记忆/人格/学习/工具都只是她的器官，不是别人装的插件。",
-    "1.2.2",
+    "1.2.3",
 )
 class FromMe(Star):
     def __init__(self, context: Context, config: AstrBotConfig | None = None) -> None:
@@ -77,6 +77,7 @@ class FromMe(Star):
             "Humanlike_Memory",
             "Humanlike_Personality",
             "Humanlike_Learning",
+            "Humanlike_AloneTime",
             PLUGIN_NAME,
         }
         out: list[str] = []
@@ -192,7 +193,7 @@ class FromMe(Star):
                     out["unknowns"] = [str(r["topic"]) for r in await cur.fetchall()]
             except Exception:
                 pass
-        lrn = self._db("Humanlike_Learning", "learning.db")
+        lrn = self._db("Humanlike_AloneTime", "learning.db") or self._db("Humanlike_Learning", "learning.db")
         if lrn:
             try:
                 uri = f"file:{lrn.replace(os.sep, '/')}?mode=ro"
